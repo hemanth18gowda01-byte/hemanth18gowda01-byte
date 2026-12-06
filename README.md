@@ -160,13 +160,14 @@ Bengaluru, India
   <img width="70%" src="https://streak-stats.demolab.com?user=hemanth18gowda01-byte&theme=tokyonight&hide_border=true&border_radius=10" />
 </p>
 
-<!-- Daily Activity Graph -->
 <h3 align="center">📈 Daily Contribution Activity</h3>
 
 <p align="center">
-  <a href="https://github.com/hemanth18gowda01-byte">
-    <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=hemanth18gowda01-byte&theme=tokyo-night&hide_border=true&area=true" />
-  </a>
+  <img
+    src="https://ghchart.rshah.org/409ba5/hemanth18gowda01-byte"
+    alt="Hemanth's GitHub Contribution Graph"
+    width="95%"
+  />
 </p>
 
 <!-- Profile Summary -->
