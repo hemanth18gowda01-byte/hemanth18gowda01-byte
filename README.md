@@ -144,16 +144,38 @@ Bengaluru, India
 
 ---
 
-## 📊 GitHub Analytics
 
+## 📊 GitHub Analytics & Daily Streaks
+
+<!-- GitHub Statistics -->
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hemanth18gowda01-byte&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hemanth18gowda01-byte&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=hemanth18gowda01-byte&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hemanth18gowda01-byte&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
+<!-- Contribution Streak -->
+<h3 align="center">🔥 Daily Contribution Streak</h3>
+
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=hemanth18gowda01-byte&theme=tokyonight&hide_border=true"/>
+  <img width="70%" src="https://streak-stats.demolab.com?user=hemanth18gowda01-byte&theme=tokyonight&hide_border=true&border_radius=10" />
 </p>
+
+<!-- Daily Activity Graph -->
+<h3 align="center">📈 Daily Contribution Activity</h3>
+
+<p align="center">
+  <a href="https://github.com/hemanth18gowda01-byte">
+    <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=hemanth18gowda01-byte&theme=tokyo-night&hide_border=true&area=true" />
+  </a>
+</p>
+
+<!-- Profile Summary -->
+<h3 align="center">⚡ Contribution Overview</h3>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hemanth18gowda01-byte&theme=tokyonight" width="95%" />
+</p>
+
 
 ---
 
